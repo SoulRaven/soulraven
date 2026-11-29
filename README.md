@@ -47,7 +47,7 @@ if __name__ == '__main__':
     print(me)
 ```
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-641%20hrs%202%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-641%20hrs%2017%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-4%20hrs%208%20mins-blue?style=flat)
 
@@ -90,19 +90,23 @@ Sunday                   1 commits           ░░░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Python                   1 hr 45 mins        █████████████████████████   99.84 % 
-Docker                   0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.16 % 
-YAML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Python                   4 hrs 30 mins       ██████████████████████░░░   86.09 % 
+C++                      36 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.52 % 
+INI                      3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.05 % 
+PHP                      3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.04 % 
+HTML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.24 % 
 
 🔥 Editors: 
-PyCharm                  1 hr 45 mins        █████████████████████████   100.00 % 
+PyCharm                  4 hrs 35 mins       ██████████████████████░░░   87.43 % 
+VS Code                  39 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.57 % 
 
 🐱‍💻 Projects: 
-PyFaultProxy             1 hr 44 mins        █████████████████████████   98.90 % 
-Unknown Project          1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.10 % 
+PyFaultProxy             4 hrs 32 mins       ██████████████████████░░░   86.66 % 
+Nano1WireMqtt            39 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.57 % 
+Unknown Project          2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.77 % 
 
 💻 Operating System: 
-Linux                    1 hr 45 mins        █████████████████████████   100.00 % 
+Linux                    5 hrs 14 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -124,7 +128,7 @@ Jinja                    2 repos             ██░░░░░░░░░�
 
 
 
- Last Updated on 28/11/2026 05:10:14 UTC
+ Last Updated on 29/11/2026 04:10:15 UTC
 <!--END_SECTION:waka-->
 
 **These Readme stats are generated using github action [awesome-readme-stats](https://github.com/anmol098/waka-readme-stats)**
