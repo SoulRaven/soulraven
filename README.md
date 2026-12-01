@@ -47,7 +47,7 @@ if __name__ == '__main__':
     print(me)
 ```
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-644%20hrs%2046%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-646%20hrs%2014%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-4%20hrs%208%20mins-blue?style=flat)
 
@@ -90,24 +90,24 @@ Sunday                   1 commits           ░░░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Python                   4 hrs 15 mins       ████████████████████░░░░░   81.99 % 
-C++                      36 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.61 % 
-TOML                     12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.04 % 
-INI                      3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.06 % 
-PHP                      3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.04 % 
+Python                   6 hrs 36 mins       ██████████████████░░░░░░░   71.53 % 
+TOML                     1 hr 27 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.87 % 
+C++                      36 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.54 % 
+Markdown                 10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.92 % 
+YAML                     6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.22 % 
 
 🔥 Editors: 
-PyCharm                  4 hrs 32 mins       ██████████████████████░░░   87.32 % 
-VS Code                  39 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.68 % 
+PyCharm                  8 hrs 34 mins       ███████████████████████░░   92.87 % 
+VS Code                  39 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.13 % 
 
 🐱‍💻 Projects: 
-PyFaultProxy             4 hrs 26 mins       █████████████████████░░░░   85.32 % 
-Nano1WireMqtt            39 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.68 % 
-flask-layers             4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.33 % 
-Unknown Project          2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.68 % 
+PyFaultProxy             5 hrs 53 mins       ████████████████░░░░░░░░░   63.77 % 
+flask-layers             2 hrs 39 mins       ███████░░░░░░░░░░░░░░░░░░   28.71 % 
+Nano1WireMqtt            39 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.13 % 
+Unknown Project          2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.39 % 
 
 💻 Operating System: 
-Linux                    5 hrs 12 mins       █████████████████████████   100.00 % 
+Linux                    9 hrs 14 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -129,7 +129,7 @@ Jinja                    2 repos             ██░░░░░░░░░�
 
 
 
- Last Updated on 30/11/2026 04:44:42 UTC
+ Last Updated on 01/12/2026 12:33:22 UTC
 <!--END_SECTION:waka-->
 
 **These Readme stats are generated using github action [awesome-readme-stats](https://github.com/anmol098/waka-readme-stats)**
