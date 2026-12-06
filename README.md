@@ -90,24 +90,22 @@ Sunday                   1 commits           ░░░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Python                   13 hrs 27 mins      ███████████████████░░░░░░   77.72 % 
-TOML                     2 hrs 14 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.94 % 
-C++                      36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.49 % 
-Markdown                 20 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.96 % 
-Text                     9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.92 % 
+Python                   10 hrs 26 mins      ███████████████████░░░░░░   76.93 % 
+TOML                     2 hrs 14 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.50 % 
+Markdown                 20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.50 % 
+Text                     9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.17 % 
+YAML                     7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.97 % 
 
 🔥 Editors: 
-PyCharm                  16 hrs 39 mins      ████████████████████████░   96.19 % 
-VS Code                  39 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.81 % 
+PyCharm                  13 hrs 34 mins      █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-flask-layers             9 hrs 12 mins       █████████████░░░░░░░░░░░░   53.19 % 
-PyFaultProxy             7 hrs 24 mins       ███████████░░░░░░░░░░░░░░   42.80 % 
-Nano1WireMqtt            39 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.81 % 
-Unknown Project          2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.21 % 
+flask-layers             9 hrs 12 mins       █████████████████░░░░░░░░   67.85 % 
+PyFaultProxy             4 hrs 21 mins       ████████░░░░░░░░░░░░░░░░░   32.05 % 
+Unknown Project          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.10 % 
 
 💻 Operating System: 
-Linux                    17 hrs 19 mins      █████████████████████████   100.00 % 
+Linux                    13 hrs 34 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -129,7 +127,7 @@ Jinja                    2 repos             ██░░░░░░░░░�
 
 
 
- Last Updated on 05/12/2026 04:54:10 UTC
+ Last Updated on 06/12/2026 04:30:48 UTC
 <!--END_SECTION:waka-->
 
 **These Readme stats are generated using github action [awesome-readme-stats](https://github.com/anmol098/waka-readme-stats)**
