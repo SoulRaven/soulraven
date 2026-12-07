@@ -90,22 +90,22 @@ Sunday                   1 commits           ░░░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Python                   10 hrs 26 mins      ███████████████████░░░░░░   76.93 % 
-TOML                     2 hrs 14 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.50 % 
-Markdown                 20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.50 % 
-Text                     9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.17 % 
-YAML                     7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.97 % 
+Python                   9 hrs 11 mins       ███████████████████░░░░░░   75.88 % 
+TOML                     2 hrs 1 min         ████░░░░░░░░░░░░░░░░░░░░░   16.76 % 
+Markdown                 20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.80 % 
+Text                     9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.31 % 
+YAML                     7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.08 % 
 
 🔥 Editors: 
-PyCharm                  13 hrs 34 mins      █████████████████████████   100.00 % 
+PyCharm                  12 hrs 7 mins       █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-flask-layers             9 hrs 12 mins       █████████████████░░░░░░░░   67.85 % 
-PyFaultProxy             4 hrs 21 mins       ████████░░░░░░░░░░░░░░░░░   32.05 % 
-Unknown Project          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.10 % 
+flask-layers             9 hrs 8 mins        ███████████████████░░░░░░   75.45 % 
+PyFaultProxy             2 hrs 58 mins       ██████░░░░░░░░░░░░░░░░░░░   24.55 % 
+Unknown Project          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 
 💻 Operating System: 
-Linux                    13 hrs 34 mins      █████████████████████████   100.00 % 
+Linux                    12 hrs 7 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -127,7 +127,7 @@ Jinja                    2 repos             ██░░░░░░░░░�
 
 
 
- Last Updated on 06/12/2026 04:30:48 UTC
+ Last Updated on 07/12/2026 04:51:33 UTC
 <!--END_SECTION:waka-->
 
 **These Readme stats are generated using github action [awesome-readme-stats](https://github.com/anmol098/waka-readme-stats)**
