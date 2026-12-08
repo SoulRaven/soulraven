@@ -90,22 +90,21 @@ Sunday                   1 commits           ░░░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Python                   9 hrs 11 mins       ███████████████████░░░░░░   75.88 % 
-TOML                     2 hrs 1 min         ████░░░░░░░░░░░░░░░░░░░░░   16.76 % 
-Markdown                 20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.80 % 
-Text                     9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.31 % 
-YAML                     7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.08 % 
+Python                   6 hrs 51 mins       █████████████████████░░░░   84.80 % 
+TOML                     46 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.59 % 
+Markdown                 9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.01 % 
+Text                     9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.91 % 
+Other                    4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.90 % 
 
 🔥 Editors: 
-PyCharm                  12 hrs 7 mins       █████████████████████████   100.00 % 
+PyCharm                  8 hrs 4 mins        █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-flask-layers             9 hrs 8 mins        ███████████████████░░░░░░   75.45 % 
-PyFaultProxy             2 hrs 58 mins       ██████░░░░░░░░░░░░░░░░░░░   24.55 % 
-Unknown Project          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
+flask-layers             6 hrs 33 mins       ████████████████████░░░░░   81.18 % 
+PyFaultProxy             1 hr 31 mins        █████░░░░░░░░░░░░░░░░░░░░   18.82 % 
 
 💻 Operating System: 
-Linux                    12 hrs 7 mins       █████████████████████████   100.00 % 
+Linux                    8 hrs 4 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -127,7 +126,7 @@ Jinja                    2 repos             ██░░░░░░░░░�
 
 
 
- Last Updated on 07/12/2026 04:51:33 UTC
+ Last Updated on 08/12/2026 08:48:14 UTC
 <!--END_SECTION:waka-->
 
 **These Readme stats are generated using github action [awesome-readme-stats](https://github.com/anmol098/waka-readme-stats)**
