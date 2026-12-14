@@ -90,20 +90,21 @@ Sunday                   1 commits           ░░░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Markdown                 0 secs              █████████████████████░░░░   84.12 % 
-Python                   0 secs              ███░░░░░░░░░░░░░░░░░░░░░░   12.52 % 
-YAML                     0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   02.23 % 
-TOML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.13 % 
+Python                   2 hrs 47 mins       ███████████████████░░░░░░   75.99 % 
+TOML                     34 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.43 % 
+Markdown                 10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.71 % 
+Other                    3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.80 % 
+YAML                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.82 % 
 
 🔥 Editors: 
-PyCharm                  0 secs              █████████████████████████   100.00 % 
+PyCharm                  3 hrs 40 mins       █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-flask-layers             0 secs              ███████████████████████░░   92.45 % 
-PyFaultProxy             0 secs              ██░░░░░░░░░░░░░░░░░░░░░░░   07.55 % 
+flask-layers             2 hrs 50 mins       ███████████████████░░░░░░   77.31 % 
+PyFaultProxy             50 mins             ██████░░░░░░░░░░░░░░░░░░░   22.69 % 
 
 💻 Operating System: 
-Linux                    0 secs              █████████████████████████   100.00 % 
+Linux                    3 hrs 40 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -125,7 +126,7 @@ Jinja                    2 repos             ██░░░░░░░░░�
 
 
 
- Last Updated on 13/12/2026 10:28:37 UTC
+ Last Updated on 14/12/2026 11:12:48 UTC
 <!--END_SECTION:waka-->
 
 **These Readme stats are generated using github action [awesome-readme-stats](https://github.com/anmol098/waka-readme-stats)**
