@@ -90,21 +90,21 @@ Sunday                   1 commits           ░░░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Python                   3 hrs 10 mins       ██████████████████████░░░   88.18 % 
-Markdown                 25 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.63 % 
-Makefile                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.12 % 
-YAML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
-Other                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
+Python                   5 hrs 39 mins       ███████████████████░░░░░░   75.15 % 
+Markdown                 1 hr 17 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.22 % 
+TOML                     19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.42 % 
+Other                    5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.32 % 
+Docker                   5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.13 % 
 
 🔥 Editors: 
-PyCharm                  3 hrs 36 mins       █████████████████████████   100.00 % 
+PyCharm                  7 hrs 31 mins       █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-flask-layers             3 hrs 31 mins       ████████████████████████░   97.65 % 
-PyFaultProxy             5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.35 % 
+flask-layers             7 hrs 20 mins       ████████████████████████░   97.62 % 
+PyFaultProxy             10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.38 % 
 
 💻 Operating System: 
-Linux                    3 hrs 36 mins       █████████████████████████   100.00 % 
+Linux                    7 hrs 31 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -126,7 +126,7 @@ Jinja                    2 repos             ██░░░░░░░░░�
 
 
 
- Last Updated on 23/12/2026 03:47:52 UTC
+ Last Updated on 24/12/2026 03:51:58 UTC
 <!--END_SECTION:waka-->
 
 **These Readme stats are generated using github action [awesome-readme-stats](https://github.com/anmol098/waka-readme-stats)**
